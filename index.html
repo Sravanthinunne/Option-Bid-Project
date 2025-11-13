@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Live Auction System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🔨 Live Auction System</h1>
+
+    <div class="add-item">
+      <h2>Add Auction Item</h2>
+      <input type="text" id="item-name" placeholder="Item Name" />
+      <input type="number" id="item-price" placeholder="Starting Price" />
+      <button onclick="addItem()">Add Item</button>
+    </div>
+
+    <div id="item-list" class="grid">
+      <!-- Auction items will appear here -->
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
